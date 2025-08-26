@@ -1,0 +1,29 @@
+.popular {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.popular h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.popular hr {
+  width: 80px;
+  height: 4px;
+  background-color: #e53935;
+  border: none;
+  margin: 0 auto 30px;
+  border-radius: 2px;
+}
+
+.popular-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  padding: 0 10px;
+}

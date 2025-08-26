@@ -1,0 +1,116 @@
+.offer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(180deg, #47fdae, #e1ffea22 60%);
+  flex-wrap: wrap;
+  gap: 2rem;
+  min-height: 100vh;
+}
+
+.offer-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 60px;
+}
+
+.offer-left h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #090909;
+  margin-bottom: 1rem;
+}
+
+.hi-icon {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.hi-icon p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ff4141;
+}
+
+.hi-icon img {
+  height: 50px;
+  width: auto;
+}
+
+.offer-left p {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #171717;
+  margin: 0.3rem 0;
+}
+
+.latest-btn {
+  display: flex;
+  width: 400px;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ff4141;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 50px;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.latest-btn:hover {
+  background-color: #e63c3c;
+  transform: scale(1.05);
+}
+
+.latest-btn img {
+  height: 25px;
+  width: auto;
+}
+
+.offer-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offer-right img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .offer {
+    flex-direction: column;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .offer-left {
+    padding-left: 0;
+    align-items: center;
+  }
+
+  .offer-left h2 {
+    font-size: 2rem;
+  }
+
+  .offer-left p {
+    font-size: 1.5rem;
+  }
+
+  .latest-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

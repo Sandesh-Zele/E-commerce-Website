@@ -1,0 +1,34 @@
+.newcollections {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 80px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.newcollections h1 {
+  color: #171717;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.newcollections hr {
+  width: 180px;
+  height: 5px;
+  border-radius: 10px;
+  background: #252525;
+  border: none;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 10px;
+}
